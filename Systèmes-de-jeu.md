@@ -12,5 +12,5 @@ Exemple de jdr :
 3. Vampire (et autre White Wolf), Shadowrun
 4. Cthulhu, INSMV,
 
-Exception:
+Exception :
 1. ET 2. L5R...
