@@ -1,0 +1,3 @@
+Here is a list of some features that need to be done. Feel free to contribute !
+
+* put in the configure file some tests for the presence or g++, Qt, _etc_.
