@@ -1,6 +1,6 @@
 ## Pour les conteneurs
 ### Liste
-* bibliothèque standard C++ (STL) : list
+* bibliothèque standard C++ (STL) : list (ou vector, parce que c'est plus pratique pour accéder à n'importe quel élément pour le modifier)
 
 ### Arbre
 * bibliothèque _Boost_ : property tree
