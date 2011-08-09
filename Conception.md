@@ -18,10 +18,12 @@
 * `sSuccess` : réussi
 * `sFailure` : échoué
 
-### classe `Model::iterator` (descend de `std::iterator`)
+### classe `Model::iterator` (hérite de `std::iterator`)
 * attributs :
    * `itType: IterationType`
    * `sState: State` (utilisé uniquement si `itType` vaut `itState`)
+* constructeurs :
+   * `Model::iterator(type: IterationType, state: State)` (avec des valeurs par défaut : `itNormal` et `sNone`)
 * méthodes :
    * _surcharge des méthodes et opérateurs d'un `std::iterator` dans les classes filles_
    * `type(): IterationType`
@@ -31,3 +33,12 @@
 * `itNormal` si itérateur normal
 * `itUnchecked` si on parcourt uniquement les éléments non finis
 * `itState` si un parcourt uniquement les éléments se trouvant dans un état donné
+
+### classe `List` (hérite de `Model`)
+(est-ce qu'on garde ce nom-là vu que finalement un vecteur c'est peut-être mieux ? En même temps le mot vecteur c'est moche et pas parlant du tout)
+
+* attributs :
+   * `data: std::vector<pair<std::string,State>>`
+* constructeurs et méthodes :
+   * _implémente les constructeurs et méthodes virtuelles de `Model`_
+   * operateur `[]: pair<std::string,State>`
