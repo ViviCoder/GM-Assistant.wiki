@@ -3,7 +3,10 @@
 * bibliothèque standard C++ (STL) : list (ou vector, parce que c'est plus pratique pour accéder à n'importe quel élément pour le modifier)
 
 ### Arbre
-* bibliothèque _Boost_ : property tree
+* bibliothèque _Boost_ : property tree (en fait, il ne semble pas adapté à l'utilisation que l'on veut en faire. Par contre, pour le XML, ça a l'air pas mal)
+* combinaison de conteneurs STL :
+   * vecteurs imbriqués
+   * map avec comme clé la position dans l'arbre (du genre "1.2.1")
 
 ## XML
 * XML de Qt, mais dépend de Qt
