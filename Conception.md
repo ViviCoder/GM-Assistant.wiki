@@ -1,6 +1,8 @@
 ### classe `Model` (virtuelle)
 * types :
-   * itérateur `iterator` (voir plus loin)
+   * itérateur `iterator` (voir plus loin) (peut-être aussi `const_iterator`, mais très semblable)
+   * type énuméré `State` (idem)
+   * type énuméré `IterationType` (idem)
 * constructeurs :
    * `Model()`
    * `Model(XMLcode: string)` (virtuelle)
@@ -11,12 +13,6 @@
    * `beginUnchecked(): iterator` (virtuelle)
    * `beginState(state: State): iterator` (virtuelle)
    * `end(): iterator` (virtuelle)
-
-### type énuméré `Model::State`
-* `sNone` : état de base
-* `sProgress` : en cours
-* `sSuccess` : réussi
-* `sFailure` : échoué
 
 ### classe `Model::iterator` (hérite de `std::iterator`)
 * attributs :
@@ -29,6 +25,12 @@
    * `type(): IterationType`
    * `state(): State`
 
+### type énuméré `Model::State`
+* `sNone` : état de base
+* `sProgress` : en cours
+* `sSuccess` : réussi
+* `sFailure` : échoué
+
 ### type énuméré `Model::IterationType`
 * `itNormal` si itérateur normal
 * `itUnchecked` si on parcourt uniquement les éléments non finis
@@ -37,8 +39,16 @@
 ### classe `List` (hérite de `Model`)
 (est-ce qu'on garde ce nom-là vu que finalement un vecteur c'est peut-être mieux ? En même temps le mot vecteur c'est moche et pas parlant du tout)
 
+* types :
+   * itérateur `iterator` (voir plus loin)
 * attributs :
    * `data: std::vector<pair<std::string,State>>`
 * constructeurs et méthodes :
    * _implémente les constructeurs et méthodes virtuelles de `Model`_
-   * operateur `[]: pair<std::string,State>`
+   * operateur `[int]: pair<std::string,State>`
+   * `setContent(index: int, content: std::string)`
+   * `setState(index: int, content: std::string)`
+   * `insert(index: int, item: pair<std::string,State>)`
+
+### classe `List::iterator` (hérite de `Model::iterator`)
+* _surcharge des méthodes nécessaires de std::iterator pour gérer les différents itérateurs_
