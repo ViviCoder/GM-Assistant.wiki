@@ -1,18 +1,18 @@
 ### classe `Model` (virtuelle)
 * types :
    * itérateur `iterator` (voir plus loin) (peut-être aussi `const_iterator`, mais très semblable)
-   * type énuméré `State` (idem)
-   * type énuméré `IterationType` (idem)
+   * type énuméré `State` (_idem_) _pas forcément membre de la classe, à voir_
+   * type énuméré `IterationType` (_idem_)
 * constructeurs :
    * `Model()`
    * `Model(XMLcode: string)` (virtuelle)
 * méthodes :
-   * `toXML(): string` (virtuelle)
+   * `toXML(): string` (virtuelle, constante)
    * `fromXML(XMLcode: string)` (virtuelle)
-   * `begin(): iterator` (virtuelle)
-   * `beginUnchecked(): iterator` (virtuelle)
-   * `beginState(state: State): iterator` (virtuelle)
-   * `end(): iterator` (virtuelle)
+   * `begin(): iterator` (virtuelle, constante)
+   * `beginUnchecked(): iterator` (virtuelle, constante)
+   * `beginState(state: State): iterator` (virtuelle, constante)
+   * `end(): iterator` (virtuelle, constante)
 
 ### classe `Model::iterator` (hérite de `std::iterator`)
 * attributs :
@@ -22,8 +22,8 @@
    * `Model::iterator(type: IterationType, state: State)` (avec des valeurs par défaut : `itNormal` et `sNone`)
 * méthodes :
    * _surcharge des méthodes et opérateurs d'un `std::iterator` dans les classes filles_
-   * `type(): IterationType`
-   * `state(): State`
+   * `type(): IterationType` (constante)
+   * `state(): State` (constante)
 
 ### type énuméré `Model::State`
 * `sNone` : état de base
@@ -45,10 +45,54 @@
    * `data: std::vector<pair<std::string,State>>`
 * constructeurs et méthodes :
    * _implémente les constructeurs et méthodes virtuelles de `Model`_
-   * operateur `[int]: pair<std::string,State>`
-   * `setContent(index: int, content: std::string)`
-   * `setState(index: int, content: std::string)`
+   * opérateur `[index: int]: pair<std::string,State>`
+   * `setContent(index: int, content: std::string)` }
+   * `setState(index: int, state: State)` } _uniquement si l'opérateur ne fonctionne pas en écriture_
    * `insert(index: int, item: pair<std::string,State>)`
+   * `remove(index: int)`
+   * `move(currentIndex: int, futureIndex: int)`
 
 ### classe `List::iterator` (hérite de `Model::iterator`)
-* _surcharge des méthodes nécessaires de std::iterator pour gérer les différents itérateurs_
+* _surcharge des méthodes nécessaires de `std::iterator` pour gérer les différents itérateurs_
+
+### classe `Tree` (hérite de `Model`) _en supposant qu'on a choisi l'implémentation en vecteurs imbriqués_
+* types :
+   * itérateur `iterator` (voir plus loin)
+* attributs :
+   * `sContent: std::string`
+   * `sState: State`
+   * `vChildren: std::vector<Tree>*`
+* constructeurs et méthodes :
+   * _implémente les constructeurs et méthodes virtuelles de `Model`_
+   * opérateur `[indices: std::string]: pair<std::string,State>`
+   * `setContent(indices: std::string, content: std::string)` }
+   * `setState(indices: std::string, state: State)` } idem _que pour `List`_
+   * `insert(indices: std::string, item: pair<std::string,State>)`
+   * `remove(indices: std::string)`
+   * `move(currentIndices: std::string, futureIndices: std::string)`
+
+### classe `Tree::iterator` (hérite de `Model::iterator`)
+* _surcharge des méthodes nécessaires de `std::iterator` pour gérer les différents itérateurs_
+
+### classe `Engine`
+* attributs
+   * `tScenario: Tree`
+   * `sNotes: std::string`
+   * `vCharacters: std::vector<Characters>`
+   * `lHistory: List`
+   * `lMusic: List`
+   * `lEffects: List`
+   * `iMusic: List::iterator`
+   * `iEffects: List::iterator`
+* constructeurs
+   * `Engine()`
+   * `Engine(file: std::string)`
+* méthodes
+   * `fromFile(file: std::string)`
+   * `toFile(file: std::string)` (constante)
+   * `scenario(): Tree` (constante)
+   * `notes()`, _etc._
+   * `currentSong(): List::iterator` (constante)
+   * `currentEffect(): List::iterator` (constante)
+   * `resetMusic(): List::iterator` _remet l'itérateur au niveau du premier morceau en cours, à la fin s'il n'y en a pas_
+   * `resetEffects(): List::iterator` idem
