@@ -70,6 +70,7 @@
    * `insert(indices: std::string, item: pair<std::string,State>)`
    * `remove(indices: std::string)`
    * `move(currentIndices: std::string, futureIndices: std::string)`
+* ne pas oublier le destructeur
 
 ### classe `Tree::iterator` (hérite de `Model::iterator`)
 * _surcharge des méthodes nécessaires de `std::iterator` pour gérer les différents itérateurs_
@@ -92,10 +93,36 @@
    * `toFile(file: std::string)` (constante)
    * `scenario(): Tree` (constante)
    * `notes()`, _etc._
-   * `characters(index: int): Character` (constante)
+   * `character(index: int): Character` (constante)
    * `addCharacter(new: Character)` (constante)
    * `removeCharacter(index: int)`
-   * `currentSong(): List::iterator` (constante)
+   * `currentMusic(): List::iterator` (constante)
    * `currentEffect(): List::iterator` (constante)
    * `resetMusic(): List::iterator` _remet l'itérateur au niveau du premier morceau en cours, à la fin s'il n'y en a pas_
-   * `resetEffects(): List::iterator` idem pour les bruitages
+   * `resetEffects(): List::iterator` idem _pour les bruitages_
+
+### classe `Character`
+* attributs :
+   * `sName: std::string`
+   * `sPlayer: std::string`
+   * `vCharacteristics: std::vector<Characteristic>`
+* constructeurs :
+   * `Character(name: std::string, player: std::string)`
+* méthodes :
+   * ̀`name(): std::string` (constante)
+   * `player(): std::string` (constante)
+   * `characteristic(index: int): Characteristic` (constante)
+   * `addCharacteristic(new: Characteristic)`
+   * `removeCharacteristic(index: int)`
+
+### classe `Characteristic`
+* attributs :
+   * `sName: std::string`
+   * ̀`fValue: float` (c'est sûr que `int` est plus fréquent, mais bon... à voir)
+* constructeurs :
+   * `Characteristic(name: std::string, value: float)`
+* méthodes :
+   * `name(): std::string` (constante)
+   * `value(): float` (constante)
+   * `setValue(value: float)`
+   * `test(rules: RulesSystem): int` (nombre de réussites) **Encore un peu flou. À préciser**
