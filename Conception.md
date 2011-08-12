@@ -3,9 +3,6 @@
    * itérateur `iterator` (voir plus loin) (peut-être aussi `const_iterator`, mais très semblable)
    * type énuméré `State` (_idem_) _pas forcément membre de la classe, à voir_
    * type énuméré `IterationType` (_idem_)
-* constructeurs :
-   * `Model()`
-   * `Model(XMLcode: string)` (virtuelle)
 * méthodes :
    * `toXML(): string` (virtuelle, constante)
    * `fromXML(XMLcode: string)` (virtuelle)
