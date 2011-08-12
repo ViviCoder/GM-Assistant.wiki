@@ -78,7 +78,7 @@
 * attributs
    * `tScenario: Tree`
    * `sNotes: std::string`
-   * `vCharacters: std::vector<Characters>`
+   * `vCharacters: std::vector<Character>`
    * `lHistory: List`
    * `lMusic: List`
    * `lEffects: List`
@@ -92,7 +92,10 @@
    * `toFile(file: std::string)` (constante)
    * `scenario(): Tree` (constante)
    * `notes()`, _etc._
+   * `characters(index: int): Character` (constante)
+   * `addCharacter(new: Character)` (constante)
+   * `removeCharacter(index: int)`
    * `currentSong(): List::iterator` (constante)
    * `currentEffect(): List::iterator` (constante)
    * `resetMusic(): List::iterator` _remet l'itérateur au niveau du premier morceau en cours, à la fin s'il n'y en a pas_
-   * `resetEffects(): List::iterator` idem
+   * `resetEffects(): List::iterator` idem pour les bruitages
