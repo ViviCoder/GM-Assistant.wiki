@@ -1,16 +1,16 @@
-### classe `Model` (virtuelle)
+### classe `Model` (abstraite)
 * types :
    * itérateur `iterator` (voir plus loin) (peut-être aussi `const_iterator`, mais très semblable)
    * type énuméré `State` (_idem_) _pas forcément membre de la classe, à voir_
    * type énuméré `IterationType` (_idem_)
 * méthodes :
-   * `toXML(): std::string` (virtuelle, constante)
-   * `fromXML(XMLcode: std::string)` (virtuelle)
-   * `begin(): iterator` (virtuelle, constante)
-   * `beginUnchecked(): iterator` (virtuelle, constante)
-   * `beginState(state: State): iterator` (virtuelle, constante)
-   * `end(): iterator` (virtuelle, constante)
-   * `clear()` (virtuelle)
+   * `toXML(): std::string` (virtuelle pure, constante)
+   * `fromXML(XMLcode: std::string)` (virtuelle pure)
+   * `begin(): iterator` (virtuelle pure, constante)
+   * `beginUnchecked(): iterator` (virtuelle pure, constante)
+   * `beginState(state: State): iterator` (virtuelle pure, constante)
+   * `end(): iterator` (virtuelle pure, constante)
+   * `clear()` (virtuelle pure)
 
 ### classe `Model::iterator` (hérite de `std::iterator`)
 * attributs :
