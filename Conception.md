@@ -3,13 +3,16 @@
    * itérateur `iterator` (voir plus loin) (peut-être aussi `const_iterator`, mais très semblable)
    * type énuméré `State` (_idem_) _pas forcément membre de la classe, à voir_
    * type énuméré `IterationType` (_idem_)
+* constructeur :
+   * `Model(XMLCode: std::string)`
 * méthodes :
-   * `toXML(): string` (virtuelle, constante)
-   * `fromXML(XMLcode: string)` (virtuelle)
+   * `toXML(): std::string` (virtuelle, constante)
+   * `fromXML(XMLcode: std::string)` (virtuelle)
    * `begin(): iterator` (virtuelle, constante)
    * `beginUnchecked(): iterator` (virtuelle, constante)
    * `beginState(state: State): iterator` (virtuelle, constante)
    * `end(): iterator` (virtuelle, constante)
+   * `clear()` (virtuelle)
 
 ### classe `Model::iterator` (hérite de `std::iterator`)
 * attributs :
@@ -45,7 +48,7 @@
    * opérateur `[index: int]: pair<std::string,State>`
    * `setContent(index: int, content: std::string)` }
    * `setState(index: int, state: State)` } _uniquement si l'opérateur ne fonctionne pas en écriture_
-   * `insert(index: int, item: pair<std::string,State>)`
+   * `insert(index: int, content: std::string, state: State)`
    * `remove(index: int)`
    * `move(currentIndex: int, futureIndex: int)`
 
