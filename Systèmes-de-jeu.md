@@ -34,6 +34,7 @@ Exception :
     * Output:
         * Nombre de réussite
         * éventuellement marge de réussite
+Tout les input à l'exception des Bonus et difficultés sont définis à la création de la skill
 
 
             
