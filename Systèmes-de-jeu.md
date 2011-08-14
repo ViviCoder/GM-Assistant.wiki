@@ -14,3 +14,26 @@ Exemple de jdr :
 
 Exception :
 1. ET 2. L5R...
+
+### Objet système de règle
+* Fonction Tir:
+    * input:
+        * Nombre de dé
+        * Type de dé (nombre de face)
+        * Nombre de plus haute valeur à ajouter
+        * règle spéciale (jet ouvert, ...)
+    * Output:
+        * Valeur final = somme des plus hautes valeurs ajoutées
+* Fonction Jet de S:
+    * Input:
+        * Nombre de Tir
+        * Bonus à chaque Tir
+        * Bonus Total si les tir s'additionnent
+        * Difficulté à comparer au résultat des tir
+        * Résultat à atteindre par le dessous ou le dessus
+    * Output:
+        * Nombre de réussite
+        * éventuellement marge de réussite
+
+
+            
