@@ -17,7 +17,7 @@ Exception :
 
 ### Objet système de règle
 * Constructeur:
-    *input:
+    * input:
         * str: Nom de la skill
         * int: Nombre de D
         * int: Type de D
