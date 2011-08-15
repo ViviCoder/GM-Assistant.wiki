@@ -16,7 +16,20 @@ Exception :
 1. ET 2. L5R...
 
 ### Objet système de règle
-* Fonction Tir:
+* Constructeur:
+    *input:
+        * str: Nom de la skill
+        * int: Nombre de D
+        * int: Type de D
+        * int: Nb PHA
+        * str: Special rule
+        * int: Nombre de Tir
+Les attributs sont ces inputs plus les outputs des 2 méthodes
+
+    Commentaire: Il serait intéressant de disposer de profil pré-rempli. par exemple "sélection d'un jeu de rôle pré-rempli" ou "définition par soit-même". mais je n'ai aucune idée de comment faire...
+
+
+* Méthode Tir:
     * input:
         * Nombre de dé
         * Type de dé (nombre de face)
@@ -24,7 +37,8 @@ Exception :
         * règle spéciale (jet ouvert, ...)
     * Output:
         * Valeur final = somme des plus hautes valeurs ajoutées
-* Fonction Jet de S:
+
+* Méthode Jet de S:
     * Input:
         * Nombre de Tir
         * Bonus à chaque Tir
