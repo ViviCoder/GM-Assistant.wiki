@@ -1,5 +1,6 @@
 ### Modèles :
 * ajout d'une méthode clear() qui vide le modèle (virtuelle pure)
+* ajout de méthodes d'ajout d'élément à la fin (une pour `List`, plusieurs pour `Tree`)
 
 ### Itérateurs sur les modéles :
 * simplification de l'héritage (avec moins de méthodes virtuelles)
