@@ -9,3 +9,6 @@
 
 ### Références
 * dans les appels de fonction, on utilise des références vers des objets plutôt que des objets eux-mêmes afin d'éviter la recopie. Si on veut qu'un objet ne puisse pas être modifié, il suffit de mettre le mot-clé `const` devant le type. Exemple : `const std::string &chaine`
+
+### XML
+* les méthodes de sauvegardes et de chargement de fichiers XML ne fonctionnent plus à base de chaînes de caractères, mais directement à partir de fichiers.
