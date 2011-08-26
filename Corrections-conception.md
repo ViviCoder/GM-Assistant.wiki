@@ -12,3 +12,6 @@
 
 ### XML
 * les méthodes de sauvegardes et de chargement de fichiers XML ne fonctionnent plus à base de chaînes de caractères, mais directement à partir de fichiers.
+* il en existe maintenant deux versions :
+   * celles qui lisent ou écrivent directement dans un fichier
+   * celles qui lisent ou écrivent dans un arbre généré par la bibliothèque libxml++ (ce sont elles qui font vraiment le travail et sont appelées par les autres)
