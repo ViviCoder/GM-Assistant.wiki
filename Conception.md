@@ -116,11 +116,11 @@
 ### classe `Characteristic`
 * attributs :
    * `sName: std::string`
-   * ̀`fValue: float` (c'est sûr que `int` est plus fréquent, mais bon... à voir)
+   * ̀`iValue: int`
 * constructeurs :
-   * `Characteristic(name: std::string, value: float)`
+   * `Characteristic(name: std::string, value: int)`
 * méthodes :
    * `name(): std::string` (constante)
-   * `value(): float` (constante)
-   * `setValue(value: float)`
+   * `value(): int` (constante)
+   * `setValue(value: int)`
    * `test(rules: RulesSystem): int` (nombre de réussites) **Encore un peu flou. À préciser**
