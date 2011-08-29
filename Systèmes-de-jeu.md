@@ -24,6 +24,7 @@ Exception :
         * int: Nb PHA
         * str: Special rule
         * int: Nombre de Tir
+        * int: Valeur de la caractéristique (ou bonus, exemple D20: Force 18-> +4)
         * Résultat à atteindre par le dessous ou le dessus
 
     Les attributs sont les inputs des 2 méthodes
