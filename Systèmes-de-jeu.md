@@ -24,6 +24,7 @@ Exception :
         * int: Nb PHA
         * str: Special rule
         * int: Nombre de Tir
+        * Résultat à atteindre par le dessous ou le dessus
 
     Les attributs sont les inputs des 2 méthodes
 
@@ -31,21 +32,14 @@ Exception :
 
 
 * Méthode Tir:
-    * input:
-        * Nombre de dé
-        * Type de dé (nombre de face)
-        * Nombre de plus haute valeur à ajouter
-        * règle spéciale (jet ouvert, ...)
     * Output:
         * Valeur final = somme des plus hautes valeurs ajoutées
 
 * Méthode Jet de D:
     * Input:
-        * Nombre de Tir
         * Bonus à chaque Tir
         * Bonus Total si les tir s'additionnent
         * Difficulté à comparer au résultat des tir
-        * Résultat à atteindre par le dessous ou le dessus
     * Output:
         * Nombre de réussite
         * éventuellement marge de réussite
