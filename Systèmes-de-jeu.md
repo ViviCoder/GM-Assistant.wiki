@@ -25,7 +25,7 @@ Exception :
         * str: Special rule
         * int: Nombre de Tir
 
-    Les attributs sont ces inputs des 2 méthodes
+    Les attributs sont les inputs des 2 méthodes
 
     Commentaire: Il serait intéressant de disposer de profil pré-rempli. par exemple "sélection d'un jeu de rôle pré-rempli" ou "définition par soit-même". mais je n'ai aucune idée de comment faire...
 
@@ -39,7 +39,7 @@ Exception :
     * Output:
         * Valeur final = somme des plus hautes valeurs ajoutées
 
-* Méthode Jet de S:
+* Méthode Jet de D:
     * Input:
         * Nombre de Tir
         * Bonus à chaque Tir
