@@ -5,4 +5,5 @@
 * explorateur d'image pour montrer aux joueurs
 * éditeur de systèmes de règles
 * possibilité d'utiliser des skins (proposé par Bic)
-* Pré-remplissage de certaines caractéristiques en spécifiant le système de règle.
+* Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
+* exceptions personnalisées pour les arbres et les listes
