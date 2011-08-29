@@ -117,10 +117,11 @@
 * attributs :
    * `sName: std::string`
    * ̀`iValue: int`
+   * `rsSystem: RulesSystem`  
 * constructeurs :
-   * `Characteristic(name: std::string, value: int)`
+   * `Characteristic(name: std::string, value: int, system: RulesSystem)`
 * méthodes :
    * `name(): std::string` (constante)
    * `value(): int` (constante)
    * `setValue(value: int)`
-   * `test(rules: RulesSystem): int` (nombre de réussites) **Encore un peu flou. À préciser**
+   * `test(): int` (nombre de réussites) **Encore un peu flou. À préciser**
