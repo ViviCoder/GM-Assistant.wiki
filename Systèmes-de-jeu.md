@@ -18,7 +18,6 @@ Exception :
 ### Objet système de règle
 * Constructeur:
     * input:
-        * str: Nom de la skill
         * int: Nombre de D
         * int: Type de D
         * int: Nb PHA
@@ -44,7 +43,13 @@ Exception :
     * Output:
         * Nombre de réussite
         * éventuellement marge de réussite
+
 Tout les input à l'exception des Bonus et difficultés sont définis à la création de la skill
 
+* Méthode privée Modificateur D20:
+    * input:
+        * Valeur
+    * output:
+        * modificateur
 
             
