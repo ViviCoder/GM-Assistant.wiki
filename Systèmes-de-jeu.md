@@ -24,7 +24,8 @@ Exception :
         * int: Nb PHA
         * str: Special rule
         * int: Nombre de Tir
-Les attributs sont ces inputs plus les outputs des 2 méthodes
+
+    Les attributs sont ces inputs des 2 méthodes
 
     Commentaire: Il serait intéressant de disposer de profil pré-rempli. par exemple "sélection d'un jeu de rôle pré-rempli" ou "définition par soit-même". mais je n'ai aucune idée de comment faire...
 
