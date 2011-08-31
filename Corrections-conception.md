@@ -15,3 +15,6 @@
 * il en existe maintenant deux versions :
    * celles qui lisent ou écrivent directement dans un fichier
    * celles qui lisent ou écrivent dans un arbre généré par la bibliothèque libxml++ (ce sont elles qui font vraiment le travail et sont appelées par les autres)
+
+### Item
+* Création d'un objet item à la place de la std::pair, de façon à pouvoir créer des classes filles.
