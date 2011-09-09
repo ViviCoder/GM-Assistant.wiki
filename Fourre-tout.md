@@ -6,7 +6,6 @@
 * éditeur de systèmes de règles
 * possibilité d'utiliser des skins (proposé par Bic)
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
-* exceptions personnalisées pour les arbres et les listes
 * possibilité de mettre des PNJ dans l'arbre de plan de scénario
 * possibilité de choisir les modules affiché dans la fenêtre GM-assistant, possibilité d'onglet, possibilité de changer la taille des modules
 * lecture/écriture d'un fichier de configuration dans lequel on stocke le fichier ouvert la dernière fois qu'on a quitté, les préférences, _etc_.
