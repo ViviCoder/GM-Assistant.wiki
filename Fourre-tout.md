@@ -11,3 +11,6 @@
 * lecture/écriture d'un fichier de configuration dans lequel on stocke le fichier ouvert la dernière fois qu'on a quitté, les préférences, _etc_.
 * historique des modifications et possibilité d'annuler et de refaire
 * filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
+* possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
+   * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
+* mieux gérer les dépendances pour accélérer la compilation (pas besoin de Qt4 pour compiler Item.cpp)
