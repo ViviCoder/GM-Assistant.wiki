@@ -10,3 +10,4 @@
 * possibilité de choisir les modules affiché dans la fenêtre GM-assistant, possibilité d'onglet, possibilité de changer la taille des modules
 * lecture/écriture d'un fichier de configuration dans lequel on stocke le fichier ouvert la dernière fois qu'on a quitté, les préférences, _etc_.
 * historique des modifications et possibilité d'annuler et de refaire
+* filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
