@@ -14,3 +14,4 @@
 * possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
    * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
 * mieux gérer les dépendances pour accélérer la compilation (pas besoin de Qt4 pour compiler Item.cpp)
+* ajout d'un module/onglet/objet déroulant, permettant la prise de note dédié à un personnage (joueur ou non-joueur) 
