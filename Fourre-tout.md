@@ -1,17 +1,22 @@
-### Bibliothèque de sons :
+## Bibliothèque de sons :
 * http://forum.cineastes.com/son-f99/ou-trouver-des-sons-t2086.html
 
-### Idées futures :
-* explorateur d'image pour montrer aux joueurs
+## Idées futures :
+
+### Court terme:
 * éditeur de systèmes de règles
-* possibilité d'utiliser des skins (proposé par Bic)
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
 * possibilité de mettre des PNJ dans l'arbre de plan de scénario
-* possibilité de choisir les modules affiché dans la fenêtre GM-assistant, possibilité d'onglet, possibilité de changer la taille des modules
-* lecture/écriture d'un fichier de configuration dans lequel on stocke le fichier ouvert la dernière fois qu'on a quitté, les préférences, _etc_.
-* historique des modifications et possibilité d'annuler et de refaire
 * filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
 * possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
    * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
-* mieux gérer les dépendances pour accélérer la compilation (pas besoin de Qt4 pour compiler Item.cpp)
 * ajout d'un module/onglet/objet déroulant, permettant la prise de note dédié à un personnage (joueur ou non-joueur) 
+
+### Long terme
+* explorateur d'image pour montrer aux joueurs
+* mieux gérer les dépendances pour accélérer la compilation (pas besoin de Qt4 pour compiler Item.cpp)
+* historique des modifications et possibilité d'annuler et de refaire
+* possibilité de choisir les modules affiché dans la fenêtre GM-assistant, possibilité d'onglet, possibilité de changer la taille des modules
+* lecture/écriture d'un fichier de configuration dans lequel on stocke le fichier ouvert la dernière fois qu'on a quitté, les préférences, _etc_.
+* possibilité d'utiliser des skins (proposé par Bic)
+
