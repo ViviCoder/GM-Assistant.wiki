@@ -12,6 +12,8 @@
 * XML de Qt, mais dépend de Qt
 * pour l'arbre, Boost gère le XML (avec RapidXML qui apparemment n'est pas complet mais ce n'est pas forcément grave pour nous)
 * sinon libxml++, interface C++ de la bibliothèque libxml2 (C) de Gnome (mais utilisable indépendamment)
+sous windows libxml++ s'installe via l'installer gtkmm qui amène toutes ses dépendance.
 
 ## Son
 * FMOD: http://www.fmod.org/
+* SDL, couplé à SDL_mixer et SDL_sound
