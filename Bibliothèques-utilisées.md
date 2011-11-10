@@ -1,3 +1,9 @@
+## Required library on Linux
+* SDL, SDL mixer, SDL sound
+* Qt4 (qmake, qt linguist)
+* libxml++
+* and the standard C++ lib STL ;)
+
 ## Pour les conteneurs
 ### Liste
 * bibliothèque standard C++ (STL) : list (ou vector, parce que c'est plus pratique pour accéder à n'importe quel élément pour le modifier)
@@ -15,5 +21,4 @@
 sous windows libxml++ s'installe via l'installer gtkmm qui amène toutes ses dépendance.
 
 ## Son
-* FMOD: http://www.fmod.org/
 * SDL, couplé à SDL_mixer et SDL_sound
