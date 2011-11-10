@@ -18,4 +18,5 @@
 * possibilité d'utiliser des skins (proposé par Bic) (long terme)
 * calcul de la durée des morceaux à l'ajout dans la liste et non pas à la lecture
 * liste des fichiers ouverts récemment (lié au fichier de configuration)
+* ajouter des raccourcis clavier pour les QCustom***Widgets
 
