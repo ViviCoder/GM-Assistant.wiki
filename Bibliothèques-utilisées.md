@@ -1,4 +1,4 @@
-## Required library on Linux
+## Required library
 * SDL, SDL mixer, SDL sound
 * Qt4 (qmake, qt linguist)
 * libxml++
