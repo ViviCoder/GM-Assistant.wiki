@@ -1,8 +1,13 @@
 ## Bibliothèque de sons :
 * http://forum.cineastes.com/son-f99/ou-trouver-des-sons-t2086.html
+* http://www.universal-soundbank.com/
 
 ## Idées futures :
 
+* option "répetition" pour la musique d'ambiance
+* ouverture de "fichier récent"
+* PNJ sans nom de joueur
+* touche "+" et "Enter"
 * éditeur de systèmes de règles
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
 * possibilité de mettre des PNJ dans l'arbre de plan de scénario
