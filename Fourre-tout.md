@@ -25,4 +25,5 @@
 * calcul de la durée des morceaux à l'ajout dans la liste et non pas à la lecture
 * liste des fichiers ouverts récemment (lié au fichier de configuration) + recharger
 * ajouter des raccourcis clavier pour les QCustom***Widgets
+* fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
 
