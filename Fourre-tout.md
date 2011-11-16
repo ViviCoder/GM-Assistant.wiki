@@ -7,7 +7,6 @@
 * Menu "interface" permettant de choisir entre plusieurs interface exemple "globale" (interface actuelle avec tout les module), "Sons uniquement": juste les 2 widget de son, Sans son: les 4 autre widgets, etc.
 * option "répetition" pour la musique d'ambiance
 * ouverture de "fichier récent"
-* PNJ sans nom de joueur
 * touche "+" et "Enter"
 * éditeur de systèmes de règles
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
