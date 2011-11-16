@@ -26,4 +26,5 @@
 * liste des fichiers ouverts récemment (lié au fichier de configuration) + recharger
 * ajouter des raccourcis clavier pour les QCustom***Widgets
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
+* menu permettant de choisir la langue de l'interface
 
