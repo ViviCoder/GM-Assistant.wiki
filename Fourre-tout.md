@@ -26,4 +26,5 @@
 * ajouter des raccourcis clavier pour les QCustom***Widgets
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
 * menu permettant de choisir la langue de l'interface
+* possibilité de dilater ou compresser un arbre en un seul clic ou touche
 
