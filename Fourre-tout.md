@@ -14,7 +14,6 @@
 * filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
 * possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
    * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
-* ajout d'un module/onglet/objet déroulant, permettant la prise de note dédié à un personnage (joueur ou non-joueur) 
 * explorateur d'image pour montrer aux joueurs
 * mieux gérer les dépendances pour accélérer la compilation (pas besoin de Qt4 pour compiler Item.cpp)
 * historique des modifications et possibilité d'annuler et de refaire
@@ -28,4 +27,6 @@
 * menu permettant de choisir la langue de l'interface
 * possibilité de dilater ou compresser un arbre en un seul clic ou touche
 * pour l'équipement des persos, etc., prévoir un système d'onglets pour le bloc-notes avec un onglet par perso plus un général
+* possibilité de déplacer les personnages et les compétences dans le QCustomTableWidget
+* drag & drop entre widgets (déplacement et copie)
 
