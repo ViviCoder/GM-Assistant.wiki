@@ -27,4 +27,5 @@
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
 * menu permettant de choisir la langue de l'interface
 * possibilité de dilater ou compresser un arbre en un seul clic ou touche
+* pour l'équipement des persos, etc., prévoir un système d'onglets pour le bloc-notes avec un onglet par perso plus un général
 
