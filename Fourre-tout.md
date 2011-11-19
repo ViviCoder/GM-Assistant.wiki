@@ -29,4 +29,5 @@
 * pour l'équipement des persos, etc., prévoir un système d'onglets pour le bloc-notes avec un onglet par perso plus un général
 * possibilité de déplacer les personnages et les compétences dans le QCustomTableWidget
 * drag & drop entre widgets (déplacement et copie)
+* penser à mettre des statusTips partout (y compris les menus des QCustom****Widgets, à réorganiser, peut-être)
 
