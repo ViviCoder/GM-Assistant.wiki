@@ -1,15 +1,14 @@
 Welcome to the GM-Assistant wiki!
 
-GM-Assistant (for Game-Master Assistant) is a software for the Game master of role playing games.
-It provides several tools to make easy a game by providing simple access to sounds, music, scenario tree, important characters reminder, easy notepad, etc.
-Its develope to be usefull on the 3 main OS: Linux, Windows, MacOSX.
+GM-Assistant (for Game-Master Assistant) is a software for game masters of role playing games.
+It makes mastering a game easy by providing several tools, like simple access to sounds, music, scenario tree, important characters reminder, easy notepad, etc.
+It is developed to be used on the 3 main operating systems: Linux, Windows, MacOSX.
 
 If you find this project interesting, you can contribute by several means :
 
 * See the [[Road map]] of the ongoing version
-* take a look at the [[To do list]] and try to do what's in
 * take in charge the translation of the software in languages that are not yet supported
-* give ideas for future versions in [[Fourre tout]]
+* give ideas for future versions in [[Fourre tout]] (in French, sorry for non-french-speaking people...)
 
 Element of Wiki :
 
