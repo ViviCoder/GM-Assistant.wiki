@@ -5,10 +5,10 @@
 * and the standard C++ lib STL ;)
 
 ## Pour les conteneurs
-### Liste
-* bibliothèque standard C++ (STL) : list (ou vector, parce que c'est plus pratique pour accéder à n'importe quel élément pour le modifier)
+### List
+* standard lib C++ (STL) : list (or vector, beacause it is easier to access each element to change it)
 
-### Arbre
+### Tree
 * bibliothèque _Boost_ : property tree (en fait, il ne semble pas adapté à l'utilisation que l'on veut en faire. Par contre, pour le XML, ça a l'air pas mal)
 * combinaison de conteneurs STL :
    * vecteurs imbriqués
