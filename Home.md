@@ -12,7 +12,7 @@ If you find this project interesting, you can contribute by several means :
 
 Element of Wiki :
 
-* [[External library]] describe (in french) the library we use
+* [[External library]] describe the library we use
 * [[Systèmes de jeu]] try to develop a RPG game system standard to be used in a random dice generator.
 
 Thank you for your interest to us.
