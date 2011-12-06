@@ -1,9 +1,9 @@
-##Road-map for the version 1.1
+##Road-map for the version 1.1 (bold when done)
 * loop button for the "Music widget"
 * Creating 2 different item for the sound: sound and music, with a control on the sound size
 * Interface menu
 * keyboard shortcuts (+ to add an item for exemple)
-* "recent file open" entry menu, involving a config file
+* **"recent file open" entry menu, involving a config file**
 * change .xml for .gma save file
 * Image item with full screen showing option
 * do not show (or desactivate) unavailable actions, and doc it via status tip
