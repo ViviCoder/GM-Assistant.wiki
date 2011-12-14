@@ -18,4 +18,4 @@
 * **characters: list of characters, possibility to add, remove and move characters, and change characteristics (inside a character)**
 
 **For all, possibility to save and load from xml save files.**
-**Linux**, MacOSX** and Windows must be supported**
+**Linux**, MacOSX **and Windows must be supported**
