@@ -4,7 +4,7 @@
 * **Interface menu**
 * keyboard shortcuts (+ to add an item for exemple)
 * **"recent file open" entry menu, involving a config file**
-* change .xml for .gma save file
+* **change .xml for .gma save file**
 * Image item with full screen showing option
 * do not show (or desactivate) unavailable actions, and doc it via status tip
 * BONUS: undo - redo 
