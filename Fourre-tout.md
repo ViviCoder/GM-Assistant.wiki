@@ -31,4 +31,5 @@
 * drag & drop entre widgets (déplacement et copie)
 * penser à mettre des statusTips partout (y compris les menus des QCustom****Widgets)
 * griser les actions impossibles dans les menus
+* auto-défilement de l'intérieur des widgets
 
