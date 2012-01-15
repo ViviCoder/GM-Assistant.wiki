@@ -34,3 +34,4 @@
 * auto-défilement de l'intérieur des widgets
 * possibilité d'ajouter une colonne dans le Tree scénario pour la page de l'évènement (en cas de scénario sorti d'un livre)
 * faire griller le menu adapté en cas d'utilisation de raccourcis clavier, permet de s'assurer de la prise en compte du raccourcis
+* menu "langue de l'interface"
