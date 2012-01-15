@@ -32,4 +32,4 @@
 * penser à mettre des statusTips partout (y compris les menus des QCustom****Widgets)
 * griser les actions impossibles dans les menus
 * auto-défilement de l'intérieur des widgets
-
+* possibilité d'ajouter une colonne dans le Tree scénario pour la page de l'évènement (en cas de scénario sorti d'un livre)
