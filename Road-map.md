@@ -1,5 +1,5 @@
 ##Road-map for the version 1.1 (bold when done)
-* loop button for the "Music widget"
+* **loop button for the "Music widget"**
 * Creating 2 different item for the sound: sound and music, with a control on the sound size
 * **Interface menu**
 * keyboard shortcuts (+ to add an item for exemple)
