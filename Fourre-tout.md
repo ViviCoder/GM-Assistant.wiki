@@ -36,3 +36,6 @@
 * faire briller le menu adapté en cas d'utilisation de raccourcis clavier, permet de s'assurer de la prise en compte du raccourcis
 * menu "langue de l'interface"
 * lors de l'édition de quelque chose à l'aide d'une fenêtre de dialogue, préremplir la fenêtre
+* afficher la durée des SoundItems dans les QCustomTreeWidgets
+* sauvegarder dans une archive qui contient le fichier XML et les données (images, sons, etc...) pour la portabilité des fichiers .gma
+* ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
