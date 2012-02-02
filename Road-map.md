@@ -2,7 +2,7 @@
 * **loop button for the "Music widget"**
 * Creating 2 different item for the sound: sound and music, with a control on the sound size
 * **Interface menu**
-* keyboard shortcuts (+ to add an item for exemple)
+* **keyboard shortcuts (+ to add an item for exemple)**
 * **"recent file open" entry menu, involving a config file**
 * **change .xml for .gma save file**
 * **Picture item** with full screen showing option
