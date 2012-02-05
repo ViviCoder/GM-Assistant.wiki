@@ -40,3 +40,4 @@
 * sauvegarder dans une archive qui contient le fichier XML et les données (images, sons, etc...) pour la portabilité des fichiers .gma
 * ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
 * modèles de jeu, en particulier pour ne pas avoir à recréer toutes les compétences à chaque jeu
+* pouvoir importer des personnages d'un autre fichier (PJ en particulier)
