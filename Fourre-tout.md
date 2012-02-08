@@ -41,3 +41,4 @@
 * ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
 * modèles de jeu, en particulier pour ne pas avoir à recréer toutes les compétences à chaque jeu
 * pouvoir importer des personnages d'un autre fichier (PJ en particulier)
+* configure : tester tous les pré-requis d'un coup ?
