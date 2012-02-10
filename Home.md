@@ -9,6 +9,7 @@ If you find this project interesting, you can contribute by several means :
 * See the [[Road map]] of the ongoing version
 * take in charge the translation of the software in languages that are not yet supported
 * give ideas for future versions in [[Fourre tout]] (in French, sorry for non-french-speaking people...)
+* shortcuts list in [[Raccourcis clavier]] (in french)
 
 Element of Wiki :
 
