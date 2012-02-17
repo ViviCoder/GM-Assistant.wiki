@@ -43,4 +43,4 @@
 * pouvoir importer des personnages d'un autre fichier (PJ en particulier)
 * configure : tester tous les pré-requis d'un coup ?
 * ajouter une action pour lire les sons et les images dans les menus popup
-* Nouveau widget de combat affichant les personnages par ordre d'initiative, autant de fois qu'ils ont d'action
+* Nouveau widget de combat affichant les personnages par ordre d'initiative, autant de fois qu'ils ont d'action, avec leurs PV
