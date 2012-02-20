@@ -2,6 +2,8 @@
 * http://forum.cineastes.com/son-f99/ou-trouver-des-sons-t2086.html
 * http://www.universal-soundbank.com/
 
+***
+
 ## Idées futures :
 
 * Menu "interface" permettant de choisir entre plusieurs interface exemple "globale" (interface actuelle avec tout les module), "Sons uniquement": juste les 2 widget de son, Sans son: les 4 autre widgets, etc.
