@@ -45,3 +45,4 @@
 * ajouter une action pour lire les sons et les images dans les menus popup
 * Nouveau widget de combat affichant les personnages par ordre d'initiative, autant de fois qu'ils ont d'action, avec leurs PV
 * fenêtre indépendante permettant de lancer des dés, sans tenir compte du système de règle
+* couleur d'arrière-plan pour les PictureItems
