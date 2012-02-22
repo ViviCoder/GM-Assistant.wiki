@@ -49,4 +49,8 @@
 * fenêtre indépendante permettant de lancer des dés, sans tenir compte du système de règle
 * couleur d'arrière-plan pour les PictureItems
 * ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable
-* Suivi de campagne
+* Suivi de campagne, par exemple :
+    * nouveau type de fichier : .gmc qui serait une archive contenant les données (son, musique, image, etc.) et les .gma de chaque scénario
+    * un nouveau menu déroulant (barre de fichier) qui propose d'afficher les anciens scénarii
+    * un nouvel onglet "note" qui serait mutualisé entre tout les scénarii.
+    * présence d'un format de stockage de l'ordre des scénarii
