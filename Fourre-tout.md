@@ -49,3 +49,4 @@
 * fenêtre indépendante permettant de lancer des dés, sans tenir compte du système de règle
 * couleur d'arrière-plan pour les PictureItems
 * ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable
+* Suivi de campagne
