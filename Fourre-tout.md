@@ -54,3 +54,4 @@
     * un nouveau menu déroulant (barre de fichier) qui propose d'afficher les anciens scénarii
     * un nouvel onglet "note" qui serait mutualisé entre tout les scénarii.
     * présence d'un format de stockage de l'ordre des scénarii
+* En cas de non "trouvage" du fichier image : affichage d'une image "fichier introuvable"
