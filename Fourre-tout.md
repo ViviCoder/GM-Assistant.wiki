@@ -42,3 +42,4 @@
     * un nouvel onglet "note" qui serait commun à tous les scénarios.
     * présence d'un format de stockage de l'ordre des scénarios
 * aperçu pour les images (et les films) à la création des items
+* MovieItem pour stocker des films
