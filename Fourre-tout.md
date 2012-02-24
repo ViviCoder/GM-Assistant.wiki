@@ -9,6 +9,7 @@
 * éditeur de systèmes de règles
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
 * possibilité de mettre des PNJ dans l'arbre de plan de scénario
+* cliquer sur un soundItem ou un CharacterItem le rajoute dans la liste correspondante (et le joue dans le cas d'un son)
 * filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
 * raccourcis pour changer rapidement l'état des items
 * possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
