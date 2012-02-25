@@ -2,7 +2,7 @@
 
 ##Road-map for the version 1.1 (bold when done)
 * **loop button for the "Music widget"**
-* Creating 2 different item for the sound: sound and music, with a control on the sound size
+* **Creating 2 different item for the sound: sound and music, with a control on the sound size** (in fact, it only checks the size)
 * **Interface menu**
 * **keyboard shortcuts (+ to add an item for exemple)**
 * **"recent file open" entry menu, involving a config file**
