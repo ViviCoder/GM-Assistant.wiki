@@ -47,3 +47,4 @@
 * traduire les messages d'erreurs (par exemple en passant pas des exceptions personnalisées possédant des attributs utilisés pour compléter des QString déjà traduites)
 * mini gestionnaire de note (inspi evernote) permettant d'afficher (sous forme d'onglet, ou de fenêtre en plus) diverses information sous forme de texte
 * PlaylistItem
+* organigramme pour les scénarios complexes avec plusieurs choix possibles
