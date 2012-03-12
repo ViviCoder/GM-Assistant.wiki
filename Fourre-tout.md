@@ -37,6 +37,7 @@
 * fenêtre indépendante permettant de lancer des dés, sans tenir compte du système de règle
 * couleur d'arrière-plan pour les PictureItems
 * ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable
+    * plus généralement, un système de calque pouvant être un masque, une annotation ou une autre image à superposer
 * Suivi de campagne, par exemple :
     * nouveau type de fichier : .gmc qui serait une archive contenant les données (son, musique, image, etc.) et les .gma de chaque scénario
     * un nouveau menu déroulant (barre de fichier) qui propose d'afficher les anciens scénarios
