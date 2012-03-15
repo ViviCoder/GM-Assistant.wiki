@@ -4,14 +4,15 @@
 _Major :_
 
 * Undo / redo, must be decided if managed globaly over all the soft or specified by widget
-* change the .gma as an archive containging all the required files:
-    * archive containing the xml save data
-    * 3 folders : sound, music, pictures
+* change the .gma as an archive containging all the required files, and with this new file format a conversion subroutine:
+ * archive containing the xml save data (old .gma)
+ * 3 folders : sound, music, pictures
 * add 2 fields in the scenario data: the title (independent of the file save name) and a short description of the scenario
 * Campaign functionality:
-    * a .gmc savefile, archive on the same format as new .gma
-    * a campaign window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
-    * a campaign note item available in the main window
+ * a .gmc savefile, archive on the same format as new .gma containing : campaign file .xml, all scenarii .xml (old .gma), 3 folders (musique, sound, picture) containing the files
+ * a campaign function to include / exclude a scenario from the campaign
+ * a campaign window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
+ * a campaign note item available in the main window 
 * add a campaign note tab in the note widget
 
 _Minor :_
