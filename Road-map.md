@@ -1,7 +1,26 @@
 ## Write the User Manual
 
 ##Road-map for version 1.2 (bold when done)
-* to be written...
+_Major :_
+
+* Undo / redo, must be decided if managed globaly over all the soft or specified by widget
+* change the .gma as an archive containging all the required files:
+    * archive containing the xml save data
+    * 3 folders : sound, music, pictures
+* add 2 fields in the scenario data: the title (independent of the file save name) and a short description of the scenario
+* Campaign functionality:
+    * a .gmc savefile, archive on the same format as new .gma
+    * a campaign window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
+    * a campaign note item available in the main window
+* add a campaign note tab in the note widget
+
+_Minor :_
+
+* shortcut to change the states of items, to expand of collapse the tree, + action to open menu
+* a new menu entry to choose the language manualy
+* drag & drop for the characters
+* auto-filling the editing fields when editing an item
+* add a new menu entry: Tools, including a basic (very basic) dice simulator and the combat widget
 
 ##Road-map for the version 1.1
 * **loop button for the "Music widget"**
