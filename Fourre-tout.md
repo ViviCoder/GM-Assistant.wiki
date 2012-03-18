@@ -49,3 +49,4 @@
 * mini gestionnaire de note (inspi evernote) permettant d'afficher (sous forme d'onglet, ou de fenêtre en plus) diverses information sous forme de texte
 * PlaylistItem
 * organigramme pour les scénarios complexes avec plusieurs choix possibles
+* sauvegarder l'état de dépliement des arbres
