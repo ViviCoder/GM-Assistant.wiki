@@ -1,6 +1,8 @@
 ## Bibliothèque de sons :
 * http://forum.cineastes.com/son-f99/ou-trouver-des-sons-t2086.html
-* http://www.universal-soundbank.com/
+
+## Bibliothèques d'images :
+* http://openclipart.org (CC0)
 
 ***
 
