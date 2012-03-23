@@ -1,7 +1,8 @@
-## Bibliothèque de sons :
-* http://forum.cineastes.com/son-f99/ou-trouver-des-sons-t2086.html
+## Bibliothèques de données libres :
+### Sons :
+* http://www.freesound.org (certaines sont CC0 = domaine public)
 
-## Bibliothèques d'images :
+### Images :
 * http://openclipart.org (CC0)
 
 ***
