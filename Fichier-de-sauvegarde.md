@@ -26,3 +26,5 @@ Le format zip présente l'avantage de pouvoir réunir plusieurs fichier en un se
 * dossier "scenario" : contenant les .xml des scénarii affiliés
 * dossier "sounds" : contenant les musiques et bruitages
 * dossier "images" : contenant les images
+
+Les deux classes correspondant à ces fichiers ont un certain nombre de points communs. Il serait bon de les faire dériver d'une classe mère qui implémente des méthodes communes.
