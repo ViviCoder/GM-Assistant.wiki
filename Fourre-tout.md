@@ -42,6 +42,7 @@
 * sauvegarder l'état de dépliement des arbres
 * possibilité d'ajouter une colonne dans le Tree scénario pour la page de l'évènement (en cas de scénario sorti d'un livre)
 * Séparer caractéristiques, compétences, etc. dans le QTableWidget
+* Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
