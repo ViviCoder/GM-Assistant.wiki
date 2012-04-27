@@ -23,6 +23,7 @@
 * MovieItem pour stocker des films
 * PlaylistItem
 * NoteItem
+* possibilité de modifier le fichier des FileItems
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
