@@ -46,6 +46,8 @@
 * Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
 * Mettre le nom des personnages en gars
 * Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
+* Onglet sur la mainwindow permettant d'afficher la page campagne et les différentes page scénario
+* Widget "Loot" contenant les items importants, donnés au PJ (par exemple) avec leur prix, leur date et lieux d'acquisition, leur propriétés, stats, etc.
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
