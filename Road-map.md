@@ -1,5 +1,14 @@
 ## Write the User Manual
 
+##Road-map for version 1.3 (bold when done)
+_Major :_
+* Campaign functionality:
+ * a .gmc savefile, archive on the same format as new .gma containing : campaign file .xml, all scenarii .xml (old .gma), 3 folders (musique, sound, picture) containing the files
+ * a campaign function to include / exclude a scenario from the campaign
+ * a campaign window/onglet on the main window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
+ * a campaign note item available in the main window 
+* add a campaign note tab in the note widget
+
 ##Road-map for version 1.2 (bold when done)
 _Major :_
 
@@ -8,12 +17,7 @@ _Major :_
  * archive containing the xml save data (old .gma)
  * 3 folders : sound, music, pictures
 * add 2 fields in the scenario data: the title (independent of the file save name) and a short description of the scenario
-* Campaign functionality:
- * a .gmc savefile, archive on the same format as new .gma containing : campaign file .xml, all scenarii .xml (old .gma), 3 folders (musique, sound, picture) containing the files
- * a campaign function to include / exclude a scenario from the campaign
- * a campaign window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
- * a campaign note item available in the main window 
-* add a campaign note tab in the note widget
+
 
 _Minor :_
 
