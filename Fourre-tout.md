@@ -64,6 +64,7 @@
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
 * Fichiers d'objets (ceux que les Pjs gardent, par exemple)
 * Générateur de personnalité (sexe, age, trait de caractère, trait physique, expression)
+* widget de gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
