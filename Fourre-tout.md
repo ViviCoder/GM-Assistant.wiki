@@ -63,6 +63,7 @@
     * présence d'un format de stockage de l'ordre des scénarios
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
 * Fichiers d'objets (ceux que les Pjs gardent, par exemple)
+* Générateur de personnalité (sexe, age, trait de caractère, trait physique, expression)
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
