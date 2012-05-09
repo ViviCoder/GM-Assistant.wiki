@@ -48,7 +48,7 @@
 * Mettre le nom des personnages en gars
 * Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
 * Onglet sur la mainwindow permettant d'afficher la page campagne et les différentes page scénario
-* Widget "Loot" contenant les items importants, donnés au PJ (par exemple) avec leur prix, leur date et lieux d'acquisition, leur propriétés, stats, etc.
+* Expliciter au maximum les messages d'erreur
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
@@ -63,9 +63,10 @@
     * un nouvel onglet "note" qui serait commun à tous les scénarios.
     * présence d'un format de stockage de l'ordre des scénarios
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
-* Fichiers d'objets (ceux que les Pjs gardent, par exemple)
+* Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
+  * éventuellement un widget associé
 * Générateur de personnalité (sexe, age, trait de caractère, trait physique, expression)
-* widget de gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
+* gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
