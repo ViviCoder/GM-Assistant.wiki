@@ -16,9 +16,10 @@
 * possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
    * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
 * afficher la durée des SoundItems dans les QCustomTreeWidgets
-* couleur d'arrière-plan pour les PictureItems
-* ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable
-    * plus généralement, un système de calque pouvant être un masque, une annotation ou une autre image à superposer
+* amélioration des PictureItems :
+  * choix de l'arrière plan
+  * ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable (plus généralement, un système de calque pouvant être un masque, une annotation ou une autre image à superposer)
+  * possibilité de placer des repères (pour les cartes)
 * aperçu pour les images (et les films) à la création des items
 * MovieItem pour stocker des films
 * PlaylistItem
