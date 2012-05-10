@@ -26,6 +26,7 @@
 * NoteItem
 * possibilité de modifier le fichier des FileItems
 * pré-selection des items selon le widget où ils sont créé (son, texte, etc)
+* possibilité de modifier le type des items
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
