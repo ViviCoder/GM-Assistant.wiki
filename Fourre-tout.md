@@ -54,6 +54,7 @@
 * Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes page scénario
 * Expliciter au maximum les messages d'erreur
 * Remettre le scénario à zéro (tel qu'il est avant de le jouer)
+* Raccourci pour renommer un item ou l'éditer
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
