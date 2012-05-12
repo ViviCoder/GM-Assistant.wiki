@@ -51,8 +51,9 @@
 * Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
 * Mettre le nom des personnages en gars
 * Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
-* Onglet sur la mainwindow permettant d'afficher la page campagne et les différentes page scénario
+* Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes page scénario
 * Expliciter au maximum les messages d'erreur
+* Remettre le scénario à zéro (tel qu'il est avant de le jouer)
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
