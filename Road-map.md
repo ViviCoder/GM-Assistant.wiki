@@ -22,7 +22,7 @@ _Major :_
 _Minor :_
 
 * shortcut to change the states of items, to expand of collapse the tree, + action to open menu
-* a new menu entry to choose the language manualy
+* a new menu entry to choose the language manually
 * drag & drop for the characters
 * add a new menu entry: Tools, including a basic (very basic) dice simulator and the combat widget
 
