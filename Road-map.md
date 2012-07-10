@@ -24,7 +24,6 @@ _Minor :_
 * shortcut to change the states of items, to expand of collapse the tree, + action to open menu
 * a new menu entry to choose the language manualy
 * drag & drop for the characters
-* auto-filling the editing fields when editing an item
 * add a new menu entry: Tools, including a basic (very basic) dice simulator and the combat widget
 
 ##Road-map for the version 1.1
