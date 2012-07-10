@@ -13,8 +13,8 @@ _Major :_
 _Major :_
 
 * Undo / redo, must be decided if managed globaly over all the soft or specified by widget
-* change the .gma as an archive containging all the required files, and with this new file format a conversion subroutine:
- * archive containing the xml save data (old .gma)
+* add the .gms as an archive containging all the required files, and with this new file format a conversion subroutine:
+ * archive containing the xml save data ( .gma)
  * 3 folders : sound, music, pictures
 * add 2 fields in the scenario data: the title (independent of the file save name) and a short description of the scenario
 
