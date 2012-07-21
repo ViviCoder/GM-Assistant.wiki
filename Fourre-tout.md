@@ -29,6 +29,7 @@
 * possibilité de modifier le type des items
 * copier, coller, couper des items
 * item contenant un lien vers un autre item
+* possibilité de jouer un CD pour la musique
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
