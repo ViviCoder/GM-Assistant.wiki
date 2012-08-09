@@ -75,6 +75,7 @@
   * éventuellement un widget associé
 * Générateur de personnalité (sexe, age, trait de caractère, trait physique, expression)
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
+* impression d'un scenario (avec choix préalable de ce qu'il faut imprimer)
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
