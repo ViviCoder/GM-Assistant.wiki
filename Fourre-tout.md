@@ -24,9 +24,7 @@
 * MovieItem pour stocker des films
 * PlaylistItem
 * NoteItem
-* possibilité de modifier le fichier des FileItems
 * pré-selection des items selon le widget où ils sont créé (son, texte, etc)
-* possibilité de modifier le type des items
 * copier, coller, couper des items
 * item contenant un lien vers un autre item
 * possibilité de jouer un CD pour la musique
@@ -41,8 +39,6 @@
 * drag & drop entre widgets (déplacement et copie)
 * auto-défilement de l'intérieur des widgets
 * faire briller le menu adapté en cas d'utilisation de raccourcis clavier, permet de s'assurer de la prise en compte du raccourcis
-* lors de l'édition de quelque chose à l'aide d'une fenêtre de dialogue, préremplir la fenêtre
-* ajouter une action pour lire les sons et les images dans les menus popup
 * traduire les messages d'erreurs (par exemple en passant pas des exceptions personnalisées possédant des attributs utilisés pour compléter des QString déjà traduites)
 * mini gestionnaire de note (inspi evernote) permettant d'afficher (sous forme d'onglet, ou de fenêtre en plus) diverses information sous forme de texte
 * organigramme pour les scénarios complexes avec plusieurs choix possibles
@@ -55,7 +51,6 @@
 * Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes page scénario
 * Expliciter au maximum les messages d'erreur
 * Remettre le scénario à zéro (tel qu'il est avant de le jouer)
-* Raccourci pour renommer un item ou l'éditer
 * Possibilité de choisir la vue par défaut pour le logiciel, pour un fichier, et de la modifier momentanément sans que cela soit inscrit dans le fichier
 
 ### Fonctionnalités :
@@ -73,9 +68,9 @@
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
 * Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
   * éventuellement un widget associé
-* Générateur de personnalité (sexe, age, trait de caractère, trait physique, expression)
+* Générateur de personnalité (sexe, âge, trait de caractère, trait physique, expression)
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
-* impression d'un scenario (avec choix préalable de ce qu'il faut imprimer)
+* impression d'un scénario (avec choix préalable de ce qu'il faut imprimer)
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
