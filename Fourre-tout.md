@@ -77,3 +77,4 @@
 * configure : tester tous les pré-requis d'un coup ?
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
 * ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
+* mise en place d'un système de tests (ex. : CppUTest, Cutter, CxxTest, Boost, Diagnostics, Qt-test, TUT)
