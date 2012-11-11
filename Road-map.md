@@ -7,7 +7,7 @@ _Major :_
  * a campaign function to include / exclude a scenario from the campaign
  * a campaign window/onglet on the main window, independent of the scenario containing the campaign informations, the list of the scenarii and showing the campaign notes
  * a campaign note item available in the main window 
-* add a campaign note tab in the note widget
+* note item, allowing to put notes in trees (clicking on it will open a tab in the note editor)
 
 ##Road-map for version 1.2 (bold when done)
 _Major :_
