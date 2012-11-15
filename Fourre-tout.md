@@ -67,6 +67,7 @@
     * un nouveau menu déroulant (barre de fichier) qui propose d'afficher les anciens scénarios
     * un nouvel onglet "note" qui serait commun à tous les scénarios.
     * présence d'un format de stockage de l'ordre des scénarios
+    * pour l'archive : zlib (C, gzip), libarchive (C, nombreux formats), lzma (C, 7-zip), PoCoZip (C++, zip, fait partie de l'ensemble PoCo qui comprend notamment un module XML), LibZip (C, zip)
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
 * Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
   * éventuellement un widget associé
