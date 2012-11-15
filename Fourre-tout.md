@@ -80,3 +80,4 @@
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
 * ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
 * mise en place d'un système de tests (ex. : CppUnit, CppTest, CppUTest, Cutter, CxxTest, Boost, Diagnostics, Qt-test, TUT)
+* remplacement de la SDL par la SFML, alternative C++
