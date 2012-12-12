@@ -74,6 +74,7 @@
 * Générateur de personnalité (sexe, âge, trait de caractère, trait physique, expression)
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
 * impression d'un scénario (avec choix préalable de ce qu'il faut imprimer)
+* fichier de configuration en XML ?
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
