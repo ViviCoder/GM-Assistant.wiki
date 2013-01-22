@@ -54,6 +54,7 @@
 * Remettre le scénario à zéro (tel qu'il est avant de le jouer)
 * Possibilité de choisir la vue par défaut pour le logiciel, pour un fichier, et de la modifier momentanément sans que cela soit inscrit dans le fichier
 * Copier/couper/coller pour les items, les compétences et les personnages
+* lecteur complet pour la musique
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
