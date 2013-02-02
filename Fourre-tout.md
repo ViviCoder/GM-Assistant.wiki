@@ -29,6 +29,7 @@
 * item contenant un lien vers un autre item
 * possibilité de jouer un CD pour la musique
 * MusicItem, avec en plus du SoundItem, la possibilité de sélectionner des plages qui apparaissent comme sous-items dans l'arbre à musique
+* TestItem, associé à un lancer de dés
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
