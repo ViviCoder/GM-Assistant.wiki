@@ -30,6 +30,8 @@
 * possibilité de jouer un CD pour la musique
 * MusicItem, avec en plus du SoundItem, la possibilité de sélectionner des plages qui apparaissent comme sous-items dans l'arbre à musique
 * TestItem, associé à un lancer de dés
+* Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
+  * éventuellement un widget associé
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
@@ -48,7 +50,7 @@
 * possibilité d'ajouter une colonne dans le Tree scénario pour la page de l'évènement (en cas de scénario sorti d'un livre)
 * Séparer caractéristiques, compétences, etc. dans le QTableWidget
 * Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
-* Mettre le nom des personnages en gars
+* Mettre le nom des personnages en gras
 * Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
 * Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes page scénario
 * Expliciter au maximum les messages d'erreur
@@ -73,8 +75,6 @@
     * présence d'un format de stockage de l'ordre des scénarios
     * pour l'archive : zlib (C, gzip), libarchive (C, nombreux formats), lzma (C, 7-zip), PoCoZip (C++, zip, fait partie de l'ensemble PoCo qui comprend notamment un module XML), LibZip (C, zip)
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
-* Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
-  * éventuellement un widget associé
 * Générateur de personnalité (sexe, âge, trait de caractère, trait physique, expression)
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
 * impression d'un scénario (avec choix préalable de ce qu'il faut imprimer)
