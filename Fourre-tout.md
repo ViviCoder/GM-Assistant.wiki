@@ -41,7 +41,7 @@
 * drag & drop entre widgets (déplacement et copie)
 * auto-défilement de l'intérieur des widgets
 * faire briller le menu adapté en cas d'utilisation de raccourcis clavier, permet de s'assurer de la prise en compte du raccourcis
-* traduire les messages d'erreurs (par exemple en passant pas des exceptions personnalisées possédant des attributs utilisés pour compléter des QString déjà traduites)
+* traduire les messages d'erreurs (par exemple en passant par des exceptions personnalisées possédant des attributs utilisés pour compléter des QString déjà traduites)
 * mini gestionnaire de note (inspi evernote) permettant d'afficher (sous forme d'onglet, ou de fenêtre en plus) diverses information sous forme de texte
 * organigramme pour les scénarios complexes avec plusieurs choix possibles
 * sauvegarder l'état de dépliement des arbres
@@ -56,6 +56,8 @@
 * Possibilité de choisir la vue par défaut pour le logiciel, pour un fichier, et de la modifier momentanément sans que cela soit inscrit dans le fichier
 * Copier/couper/coller pour les items, les compétences et les personnages
 * lecteur complet pour la musique
+    * arrêt de la musique avec fondu
+    * réglage du volume
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
