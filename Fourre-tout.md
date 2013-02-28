@@ -9,29 +9,34 @@
 
 ## Idées futures :
 ### Items :
-* possibilité de mettre des PNJ dans l'arbre de plan de scénario
-* cliquer sur un soundItem ou un CharacterItem le rajoute dans la liste correspondante (et le joue dans le cas d'un son)
-* filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
-* raccourcis pour changer rapidement l'état des items
-* possibilité de laisser le logiciel gérer l'état des items dans le cas de la musique et les sons (joué, en cours, impossible à jouer)
+#### Nouveaux :
+* CharacterItem : possibilité de mettre des PNJ dans l'arbre de plan de scénario
+* MovieItem pour stocker des films
+* PlaylistItem contenant une liste de morceaux à jouer
+   * peut éventuellement les rajouter automatiquement dans la liste
+* NoteItem contenant un texte plus ou moins long
+* LinkItem contenant un lien vers un autre item
+* MusicItem ajoutant la possibilité de sélectionner des plages qui apparaissent comme sous-items dans l'arbre à musique
+* TestItem, associé à un lancer de dés
+* ObjectItem pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
+  * éventuellement un widget associé
+
+#### Améliorations :
+* SoundItem :
    * pour la musique, possibilité de sélectionner plusieurs musiques et le moteur les met en `unchecked` et au fur et à mesure qu'il les joue, les met en success ou failure selon qu'il arrive à lire ou pas
-* afficher la durée des SoundItems dans les QCustomTreeWidgets
-* amélioration des PictureItems :
+   * afficher la durée des SoundItems dans les QCustomTreeWidgets
+* ImageItem :
   * choix de l'arrière plan
   * ajouter des filtres de dissimulation sur une image, par exemple une liste de filtre activable (plus généralement, un système de calque pouvant être un masque, une annotation ou une autre image à superposer)
   * possibilité de placer des repères (pour les cartes)
+
+#### Fonctionnalités associées :
+* cliquer sur un soundItem ou un CharacterItem le rajoute dans la liste correspondante (et le joue dans le cas d'un son)
+* filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
+* raccourcis pour changer rapidement l'état des items
 * aperçu pour les images (et les films) à la création des items
-* MovieItem pour stocker des films
-* PlaylistItem
-* NoteItem
 * pré-selection des items selon le widget où ils sont créé (son, texte, etc)
 * copier, coller, couper des items
-* item contenant un lien vers un autre item
-* possibilité de jouer un CD pour la musique
-* MusicItem, avec en plus du SoundItem, la possibilité de sélectionner des plages qui apparaissent comme sous-items dans l'arbre à musique
-* TestItem, associé à un lancer de dés
-* Type d'item pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
-  * éventuellement un widget associé
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
@@ -60,6 +65,7 @@
 * lecteur complet pour la musique
     * arrêt de la musique avec fondu
     * réglage du volume
+    * possibilité de jouer un CD
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
