@@ -68,6 +68,7 @@
     * arrêt de la musique avec fondu
     * réglage du volume
     * possibilité de jouer un CD
+* faire en sorte que la colonne d'état des treeWidgets soit toujours visible
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
