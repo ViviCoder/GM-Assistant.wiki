@@ -20,6 +20,7 @@
 * TestItem, associé à un lancer de dés
 * ObjectItem pour les objets importants, donnés aux PJs (par exemple) avec leur prix, leur date et lieux d'acquisition, leurs propriétés, stats, etc.
   * éventuellement un widget associé
+  * possibilité de les faire glisser dans un CharacterItem
 * BattleItem contenant les différents intervenants et lançant automatiquement le widget de combat.
   * tire l'initiative pour les PNJ ?
 
