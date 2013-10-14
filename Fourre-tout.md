@@ -70,6 +70,7 @@
     * réglage du volume
     * possibilité de jouer un CD
 * faire en sorte que la colonne d'état des treeWidgets soit toujours visible
+* mettre le simulateur de dés en module
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
