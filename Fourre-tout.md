@@ -98,3 +98,4 @@
 * mise en place d'un système de tests (ex. : CppUnit, CppTest, CppUTest, Cutter, CxxTest, Boost, Diagnostics, Qt-test, TUT)
 * écran de démarrage pour patienter lors du chargement
 * remplacer les chaînes de caractères codées en dur par des defines ou des consts
+* inliner les méthodes simples (les accesseurs, par exemple)
