@@ -90,6 +90,9 @@
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
 * impression d'un scénario (avec choix préalable de ce qu'il faut imprimer)
 * fichier de configuration en XML ?
+* plug-in pour enrichir la version de base
+    * sorte de médiathèque pour gérer les fichiers souvent utilisés
+    * générateur de dés et gestionnaire de combat en plug-in plutôt que dans la version de base ?
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
