@@ -98,7 +98,8 @@
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
 * fichier de sauvegarde (on stocke la version précédente dans un autre fichier avant d'écraser un fichier)
-* ouvrir un fichier gma en cliquant dessus (et en ligne de commande)
+* ouvrir un fichier gma en cliquant dessus
+* enrichissement de la commande gm-assistant (par exemple, option -v pour le débogage)
 * mise en place d'un système de tests (ex. : CppUnit, CppTest, CppUTest, Cutter, CxxTest, Boost, Diagnostics, Qt-test, TUT)
 * écran de démarrage pour patienter lors du chargement
 * remplacer les chaînes de caractères codées en dur par des defines ou des consts
