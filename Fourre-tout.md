@@ -94,6 +94,7 @@
     * sorte de médiathèque pour gérer les fichiers souvent utilisés
     * générateur de dés et gestionnaire de combat en plug-in plutôt que dans la version de base ?
 * numéroter les persos identiques dans la fenêtre de combat
+* note pour chaque perso
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
