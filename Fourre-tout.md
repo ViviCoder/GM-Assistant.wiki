@@ -105,3 +105,5 @@
 * écran de démarrage pour patienter lors du chargement
 * remplacer les chaînes de caractères codées en dur par des defines ou des consts
 * inliner les méthodes simples (les accesseurs, par exemple)
+* passer à Qt5 (et remplacer Phonon par Qt::Multimedia)
+* gérer le son directement dans les widgets et pas dans la fenêtre principale
