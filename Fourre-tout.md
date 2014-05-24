@@ -72,6 +72,7 @@
 * faire en sorte que la colonne d'état des treeWidgets soit toujours visible
 * mettre le simulateur de dés en module
 * afficher les rapports des nouvelles versions dans le menu Aide, un lien vers la/les docs, etc.
+* éditer les dates des métadonnées avec une vue calendaire
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
