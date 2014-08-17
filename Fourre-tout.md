@@ -40,6 +40,7 @@
 * aperçu pour les images (et les films) à la création des items
 * pré-selection des items selon le widget où ils sont créé (son, texte, etc)
 * copier, coller, couper des items
+* jouer plusieurs musiques en même temps (avec possibilité de mixage)
 
 ### Interface :
 * historique des modifications et possibilité d'annuler et de refaire
