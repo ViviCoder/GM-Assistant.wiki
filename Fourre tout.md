@@ -112,3 +112,4 @@
 * inliner les méthodes simples (les accesseurs, par exemple)
 * passer à Qt5 (et remplacer Phonon par Qt::Multimedia)
 * gérer le son directement dans les widgets et pas dans la fenêtre principale
+* version tablette
