@@ -9,6 +9,10 @@ _Major :_
 * playlist item, allowing to play a set of musics
 * possibility to import elements of a former scenario into a new scenario (plot -> history, properties, characters,...)
 
+_Minor :_
+
+*Dice simulator : remove the limit of 10 dices, add a "sum calculator", add a "difficulty check" that count the number of dices with a value above or under a set value.
+
 ##Road-map for version 1.2 (bold when done)
 _Major :_
 
