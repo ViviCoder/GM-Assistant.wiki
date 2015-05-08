@@ -11,7 +11,7 @@ _Major :_
 
 _Minor :_
 
-*Dice simulator : remove the limit of 10 dices, add a "sum calculator", add a "difficulty check" that count the number of dices with a value above or under a set value.
+* Dice simulator : remove the limit of 10 dices, add a "sum calculator", add a "difficulty check" that count the number of dices with a value above or under a set value.
 
 ##Road-map for version 1.2 (bold when done)
 _Major :_
