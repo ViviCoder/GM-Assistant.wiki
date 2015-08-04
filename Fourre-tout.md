@@ -61,7 +61,7 @@
 * Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
 * Mettre le nom des personnages en gras
 * Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
-* Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes page scénario
+* Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes pages scénario
 * Expliciter au maximum les messages d'erreur
 * Remettre le scénario à zéro (tel qu'il est avant de le jouer)
 * Possibilité de choisir la vue par défaut pour le logiciel, pour un fichier, et de la modifier momentanément sans que cela soit inscrit dans le fichier
@@ -100,6 +100,7 @@
 * note pour chaque perso
 * sous-profils pour les personnages selon les effets actifs (protection, boost, etc.)
 * compteur de tours dans le gestionnaire de combat
+* somme, min, max, nombre vérifiant certains critères, tri des résultats du simulateur de dés (plus limité à 10)
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
