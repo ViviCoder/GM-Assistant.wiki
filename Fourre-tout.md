@@ -36,31 +36,24 @@
 #### Fonctionnalités associées :
 * cliquer sur un soundItem ou un CharacterItem le rajoute dans la liste correspondante (et le joue dans le cas d'un son)
 * filtres dans les TreeWidget, pour n'afficher que certains items (non finis, par exemple)
-* raccourcis pour changer rapidement l'état des items
 * aperçu pour les images (et les films) à la création des items
 * pré-selection des items selon le widget où ils sont créé (son, texte, etc)
 * copier, coller, couper des items
 * jouer plusieurs musiques en même temps (avec possibilité de mixage)
 
 ### Interface :
-* historique des modifications et possibilité d'annuler et de refaire
 * possibilité de choisir les modules affiché dans la fenêtre GM-assistant, possibilité d'onglet, possibilité de changer la taille des modules
 * possibilité d'utiliser des skins (proposé par Bic) (long terme)
-* menu permettant de choisir la langue de l'interface
 * possibilité de dilater ou compresser un arbre en un seul clic ou touche
-* possibilité de déplacer les personnages et les compétences dans le QCustomTableWidget
 * drag & drop entre widgets (déplacement et copie)
 * auto-défilement de l'intérieur des widgets
 * faire briller le menu adapté en cas d'utilisation de raccourcis clavier, permet de s'assurer de la prise en compte du raccourcis
 * traduire les messages d'erreurs (par exemple en passant par des exceptions personnalisées possédant des attributs utilisés pour compléter des QString déjà traduites)
-* mini gestionnaire de note (inspi evernote) permettant d'afficher (sous forme d'onglet, ou de fenêtre en plus) diverses information sous forme de texte
 * organigramme pour les scénarios complexes avec plusieurs choix possibles
-* sauvegarder l'état de dépliement des arbres
 * possibilité d'ajouter une colonne dans le Tree scénario pour la page de l'évènement (en cas de scénario sorti d'un livre)
 * Séparer caractéristiques, compétences, etc. dans le QTableWidget
 * Fenêtre de démarrage demandant si l'utilisateur veut créer un nouveau fichier (campagne ou scénario), ouvrir le dernier utilisé ou un autre (ou encore à terme créer un nouveau à partir d'un modèle)
 * Mettre le nom des personnages en gras
-* Plutôt que Nom du joueur, mettre Détail (Nom du joueur pour un PJ, description pour un PNJ)
 * Onglet sur la fenêtre principale permettant d'afficher la page campagne et les différentes pages scénario
 * Expliciter au maximum les messages d'erreur
 * Remettre le scénario à zéro (tel qu'il est avant de le jouer)
@@ -80,14 +73,11 @@
 * Pré-remplissage de certaines caractéristiques en spécifiant le système de règle
 * pour l'équipement des persos, etc., prévoir un système d'onglets pour le bloc-notes avec un onglet par perso plus un général
 * pouvoir importer des personnages d'un autre fichier (PJ en particulier)
-* Nouveau widget de combat affichant les personnages par ordre d'initiative, autant de fois qu'ils ont d'action, avec leurs PV
-* fenêtre indépendante permettant de lancer des dés, sans tenir compte du système de règle
 * Suivi de campagne, par exemple :
     * nouveau type de fichier : .gmc qui serait une archive contenant les données (son, musique, image, etc.) et les .gma de chaque scénario
     * un nouveau menu déroulant (barre de fichier) qui propose d'afficher les anciens scénarios
     * un nouvel onglet "note" qui serait commun à tous les scénarios.
     * présence d'un format de stockage de l'ordre des scénarios
-    * pour l'archive : zlib (C, gzip), libarchive (C, nombreux formats), lzma (C, 7-zip), PoCoZip (C++, zip, fait partie de l'ensemble PoCo qui comprend notamment un module XML), LibZip (C, zip)
 * Fichiers de persos pour les PJs et PNJs suivis qui peuvent évoluer et réutilisés dans plusieurs scénarios
 * Générateur de personnalité (sexe, âge, trait de caractère, trait physique, expression)
 * gestion de la Chronologie, avec éventuellement inclusion de date et heure (ig) dans les items standard
@@ -114,3 +104,4 @@
 * passer à Qt5 (et remplacer Phonon par Qt::Multimedia)
 * gérer le son directement dans les widgets et pas dans la fenêtre principale
 * version tablette
+* recherche de mises à jour
