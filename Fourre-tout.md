@@ -91,6 +91,7 @@
 * sous-profils pour les personnages selon les effets actifs (protection, boost, etc.)
 * compteur de tours dans le gestionnaire de combat
 * somme, min, max, nombre vérifiant certains critères, tri des résultats du simulateur de dés (plus limité à 10)
+* possibilité de rajouter des personnages en cours de combat dans le gestionnaire dédié
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
