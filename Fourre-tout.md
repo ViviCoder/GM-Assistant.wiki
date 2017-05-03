@@ -67,6 +67,7 @@
 * mettre le simulateur de dés en module
 * afficher les rapports des nouvelles versions dans le menu Aide, un lien vers la/les docs, etc.
 * éditer les dates des métadonnées avec une vue calendaire
+* proposer d'éditer les métadonnées à la création d'un nouveau scénario/campagne
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
