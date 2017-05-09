@@ -68,6 +68,7 @@
 * afficher les rapports des nouvelles versions dans le menu Aide, un lien vers la/les docs, etc.
 * éditer les dates des métadonnées avec une vue calendaire
 * proposer d'éditer les métadonnées à la création d'un nouveau scénario/campagne
+* possibilité de rechercher une chaîne de caractères dans un scénario (ou seulement dans un module)
 
 ### Fonctionnalités :
 * éditeur de systèmes de règles
