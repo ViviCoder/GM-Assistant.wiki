@@ -1,6 +1,4 @@
-## Write the User Manual
-
-##Road-map for version 1.3 (bold when done)
+## Road-map for version 1.3 (bold when done)
 _Major :_
 
 * tabs in the note editor
@@ -15,7 +13,7 @@ _Minor :_
 * enable drag & drop between modules
 * implement copy/cut & paste in modules (optional)
 
-##Road-map for version 1.2 (bold when done)
+## Road-map for version 1.2 (bold when done)
 _Major :_
 
 * **Undo / redo, must be decided if managed globaly over all the soft or specified by widget**
@@ -32,7 +30,7 @@ _Minor :_
 * **drag & drop for the characters**
 * **add a new menu entry: Tools, including a basic (very basic) dice simulator and the combat widget**
 
-##Road-map for the version 1.1
+## Road-map for the version 1.1
 * **loop button for the "Music widget"**
 * **Creating 2 different item for the sound: sound and music, with a control on the sound size** (in fact, it only checks the size)
 * **Interface menu**
@@ -45,7 +43,7 @@ _Minor :_
 
 
 
-##Road-map for the version 1.0
+## Road-map for the version 1.0
 * **scenario, background, music and sounds: deployable tree, possibility to add, delete, drag & drop the items, and change their states**
 * **music and sounds: playable sounds by double click**
 * **notes: minimalist text editor**
