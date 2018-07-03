@@ -95,6 +95,12 @@
 * somme, min, max, nombre vérifiant certains critères, tri des résultats du simulateur de dés (plus limité à 10)
 * possibilité de rajouter des personnages en cours de combat dans le gestionnaire dédié
 * possibilité de sauvegarder l'état d'un combat lorsque l'on arrête une partie en plein combat
+* version internet
+    * contrôle des images et des sons à distance
+    * chat
+    * liaison vocale
+        * possibilité de sélectionner quels joueurs entendent
+        * filtres audio (reverb, distorsion, etc.)
 
 ### Autres :
 * configure : tester tous les pré-requis d'un coup ?
