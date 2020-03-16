@@ -93,6 +93,7 @@
 * sous-profils pour les personnages selon les effets actifs (protection, boost, etc.)
 * compteur de tours dans le gestionnaire de combat
 * somme, min, max, nombre vérifiant certains critères, tri des résultats du simulateur de dés (plus limité à 10)
+* parser permettant de spécifier des lancers de dés plus ou moins complexes
 * possibilité de rajouter des personnages en cours de combat dans le gestionnaire dédié
 * possibilité de sauvegarder l'état d'un combat lorsque l'on arrête une partie en plein combat
 * version internet
